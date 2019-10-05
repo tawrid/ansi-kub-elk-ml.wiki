@@ -47,7 +47,7 @@ Now in our project we have used the following pods:
 * Sensors: Telescope: Optical and Radio
 
 ![Implementation Pods](https://github.com/tawrid/ansi-kub-elk-ml/blob/master/Automation.png)
- **Image: Implementation Pods**
+ **Image: Pods Implementation**
 
 
 
