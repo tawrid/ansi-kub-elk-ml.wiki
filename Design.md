@@ -1,4 +1,8 @@
-# Design Introduction
+# Introduction
+
+This project addresses the issue of deployment automation. You are capable of deploying and un-deploying the whole enterprise architecture via automation. In order to do that Ansible is used to deploy the Kubernetes master and then all the relevant workers. 
+
+# Design 
 
 Architecture and solution deployment automation is a necessity for any startup or freelancer. This project shows how to do that and to run these in a scalable way.
 
