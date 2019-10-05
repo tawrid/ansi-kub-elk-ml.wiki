@@ -12,7 +12,8 @@ Our deployment is going to be completed in three steps:
 2. Provision Workers
 3. Test
 
-Image: Provisioning Steps
+![Provisioning Steps](https://github.com/tawrid/ansi-kub-elk-ml/blob/master/Automation%20-%20Deployment_Workflow.png)
+
 
 At high level, Master will include Kubernetes binaries as well as relevant packages.
 Whereas workers are categorized in these followings:
@@ -23,7 +24,7 @@ Whereas workers are categorized in these followings:
 * Machine Learning
 * Sensors
 
-Image: Master-Workers High Level
+![Master-Workers High Level](https://github.com/tawrid/ansi-kub-elk-ml/blob/master/Automation%20-%20Master_Worker.png)
 
 
 Details features of the workers are below:
@@ -34,7 +35,8 @@ Details features of the workers are below:
 * Machine Learning: Includes Log statistics and algorithm runner related components
 * Sensors: Various IoT devices
 
-Image: Workers Stacks Abstract
+![Workers Stacks Abstract](https://github.com/tawrid/ansi-kub-elk-ml/blob/master/Automation%20-%20Deployment_Stacks.png)
+
 
 Now in our project we have used the following pods:
 
@@ -44,7 +46,7 @@ Now in our project we have used the following pods:
 * Machine Learning: Python3, Numpy and Streamlit
 * Sensors: Telescope: Optical and Radio
 
-Image: Implementation
+![Implementation Pods](https://github.com/tawrid/ansi-kub-elk-ml/blob/master/Automation.png)
  
 
 
