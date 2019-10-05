@@ -1,0 +1,52 @@
+# Design Introduction
+
+Architecture and solution deployment automation is a necessity for any startup or freelancer. This project shows how to do that and to run these in a scalable way.
+
+Our deployment is going to be completed in three steps:
+
+1. Provision Master
+2. Provision Workers
+3. Test
+
+Image: Provisioning Steps
+
+At high level, Master will include Kubernetes binaries as well as relevant packages.
+Whereas workers are categorized in these followings:
+
+* Application
+* Infrastructure
+* Data Analytics
+* Machine Learning
+* Sensors
+
+Image: Master-Workers High Level
+
+
+Details features of the workers are below:
+
+* Application: Includes WAF, Client Framework, Server Framework and Database components
+* Infrastructure: Includes Monitoring component(s)
+* Data Analytics: Includes Log Forwarder, Log Processor and Log Display UI components
+* Machine Learning: Includes Log statistics and algorithm runner related components
+* Sensors: Various IoT devices
+
+Image: Workers Stacks Abstract
+
+Now in our project we have used the following pods:
+
+* Application: ModSecurity, Angular, Ruby+NGINX and Postgres
+* Infrastructure: Zabbix
+* Data Analytics: Filebit, LogStash, Elastic Search and Kibana
+* Machine Learning: Python3, Numpy and Streamlit
+* Sensors: Telescope: Optical and Radio
+
+Image: Implementation
+ 
+
+
+
+
+
+
+
+
