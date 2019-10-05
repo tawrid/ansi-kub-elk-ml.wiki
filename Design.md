@@ -24,7 +24,7 @@ Image: Master-Workers High Level
 
 Details features of the workers are below:
 
-* Application: Includes WAF, Client Framework, Server Framework and Database components
+* Application: Includes Web Application Firewall (WAF), Client Framework, Server Framework and Database components
 * Infrastructure: Includes Monitoring component(s)
 * Data Analytics: Includes Log Forwarder, Log Processor and Log Display UI components
 * Machine Learning: Includes Log statistics and algorithm runner related components
