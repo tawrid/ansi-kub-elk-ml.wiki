@@ -1,10 +1,10 @@
 # Introduction
 
-This project addresses the issue of deployment automation. You are capable of deploying and un-deploying the whole enterprise architecture via automation. In order to do that Ansible is used to deploy the Kubernetes master and then all the relevant workers. 
+This project addresses the issue of deployment automation. You are capable of deploying and un-deploying the entire architecture via automation. In order to do that Ansible is used to deploy the Kubernetes master and relevant workers. 
 
 # Design 
 
-Architecture and solution deployment automation is a necessity for any startup or freelancer. This project shows how to do that and to run these in a scalable way.
+Rapid solution development and deployment automation are the essential necessities for any startup or freelancer. This project shows how to do that and to run these in a scalable way.
 
 Our deployment is going to be completed in three steps:
 
@@ -16,7 +16,7 @@ Our deployment is going to be completed in three steps:
 **Image: Provisioning Steps**
 
 At high level, Master will include Kubernetes binaries as well as relevant packages.
-Whereas workers are categorized in these followings:
+Whereas workers are categorized in these following container types:
 
 * Application
 * Infrastructure
