@@ -47,7 +47,7 @@ Now in our project we have used the following pods:
 
 * Application: ModSecurity, Angular, Ruby+NGINX and Postgres
 * Infrastructure: Zabbix
-* Data Analytics: Filebit, LogStash, Elastic Search and Kibana
+* Data Analytics: Filebeat, LogStash, Elastic Search and Kibana
 * Machine Learning: Python3, Numpy and Streamlit
 * Sensors: Telescope: Optical and Radio
 
